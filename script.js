@@ -116,7 +116,7 @@ function twilight() {
   //check if the password is correct
   if (clicks == 5 && password == true) {
     console.log("YOU ESCAPED");
-    window.location.href = "https://yx9fmy.csb.app/";
+    window.location.href = "https://jordojumbo.github.io/JeffTheKiller-EscapeRoom3/";
   } else if (clicks == 5 && password == false) {
     console.log("WRONG");
     clicks = 0;
@@ -170,4 +170,5 @@ function clickmatch(e) {
     e.remove();
   }
 }
+
 
