@@ -13,7 +13,7 @@ function hideModal() {
 }
 
 function nextEscapeRoomPage() {
-  window.location.href = "https://rtqj9s.csb.app/";
+  window.location.href = "https://jordojumbo.github.io/JeffTheKiller-EscapeRoom3/";
 }
 
 function dash() {
@@ -170,3 +170,4 @@ function clickmatch(e) {
     e.remove();
   }
 }
+
